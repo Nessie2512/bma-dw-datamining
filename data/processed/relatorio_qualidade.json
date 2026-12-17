@@ -1,0 +1,42 @@
+{
+  "workbook": "BMA 2026.2027ORIGINAL.xlsx",
+  "worksheets": 22,
+  "alunos": 623,
+  "fact_rows": 5607,
+  "expected_alunos_from_spec": 499,
+  "expected_fact_rows_from_spec": 4491,
+  "spec_count_matches_workbook": false,
+  "source_codes_reused_across_worksheets": 25,
+  "dob_populated_records": 11,
+  "records_per_class": {
+    "CRECHE A": 15,
+    "CRECHE B": 44,
+    "KG 1 A": 36,
+    "KG 1B": 36,
+    "KG 2 A": 28,
+    "KG 2 B": 25,
+    "KG 3 A": 31,
+    "KG 3 B": 37,
+    "PRI 1A": 27,
+    "PR 1 B": 23,
+    "PRI 1 C": 25,
+    "PRI 2 A": 24,
+    "PRI 2 B": 22,
+    "PRI 3 A": 35,
+    "PRI 3 B": 34,
+    "PRI 4 A": 29,
+    "PRI 4B": 55,
+    "PRI 5 A": 24,
+    "JSS1 A": 25,
+    "JSS1 B": 11,
+    "JSS 2 A": 22,
+    "JSS 3 A": 15
+  },
+  "privacy": {
+    "names_exported": false,
+    "phone_numbers_exported": false,
+    "source_student_codes_exported": false,
+    "student_code_is_generated": true
+  },
+  "payment_semantics": "PAID maps to 1; blank maps to 0 and is a missing/blank record, not a confirmed delinquency."
+}

@@ -1,0 +1,19 @@
+{
+  "algorithm": "KMeans",
+  "n_clusters": 4,
+  "random_state": 42,
+  "n_init": 20,
+  "records_clustered": 623,
+  "numeric_features": [
+    "total_meses_pagos",
+    "pagou_setembro",
+    "pagou_trimestre_1",
+    "tem_telefone"
+  ],
+  "categorical_features": [
+    "nivel_ensino",
+    "nacionalidade",
+    "genero"
+  ],
+  "interpretation": "Exploratory groups only; a blank monthly cell does not establish delinquency."
+}
