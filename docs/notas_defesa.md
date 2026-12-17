@@ -47,6 +47,8 @@ alunos ativos e se a expectativa de 499 está desatualizada. O ficheiro
 
 ## Importação no Power BI
 
+O relatório foi montado e guardado em
+[`../powerbi/bma_quitacao_2026_2027.pbix`](../powerbi/bma_quitacao_2026_2027.pbix).
 Importar `Dim_Aluno_Minerado.csv`, `Dim_Turma.csv`, `Dim_Mes.csv` e
 `Fato_Pagamento_Mensal.csv`. Criar relações 1:* a partir das dimensões:
 
@@ -86,10 +88,9 @@ AVERAGEX(
 Não chamar “inadimplentes” aos alunos com lacunas; apresentar a métrica como
 ausência de marcador no workbook.
 
-O `powerbi/ProjectDM.pbix` existente foi preservado, mas contém uma página sem
-visuais. A montagem e validação do relatório final requerem o Power BI Desktop;
-este ambiente Linux só permite preparar as tabelas, relações sugeridas e
-medidas DAX acima.
+O procedimento detalhado para recriar ou explicar o relatório, incluindo os
+comandos, o código, as medidas DAX, os visuais e perguntas prováveis da defesa,
+está em [`guia_implementacao.md`](guia_implementacao.md).
 
 ## Limitações e privacidade
 

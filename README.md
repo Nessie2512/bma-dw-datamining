@@ -93,10 +93,10 @@ Importe `Dim_Aluno_Minerado.csv`, `Dim_Turma.csv`, `Dim_Mes.csv` e
 cluster. As medidas e a proposta de páginas estão em
 [`docs/notas_defesa.md`](docs/notas_defesa.md).
 
-`powerbi/ProjectDM.pbix` não foi alterado: o ficheiro existente tem uma página
-sem visuais, e este ambiente Linux não dispõe do Power BI Desktop para criar ou
-validar um relatório `.pbix`. Os CSVs, as relações sugeridas e as medidas DAX
-estão prontos para a montagem no Power BI Desktop.
+O relatório foi montado no Power BI Desktop e guardado em
+[`powerbi/bma_quitacao_2026_2027.pbix`](powerbi/bma_quitacao_2026_2027.pbix).
+O guia detalhado de implementação, código, DAX, visuais e perguntas de defesa
+está em [`docs/guia_implementacao.md`](docs/guia_implementacao.md).
 
 ## Estrutura
 
@@ -109,7 +109,9 @@ scripts/
   02_datamining.py
 powerbi/
   ProjectDM.pbix              # projeto Power BI existente
+  bma_quitacao_2026_2027.pbix # dashboard concluído
 docs/
+  guia_implementacao.md
   notas_defesa.md
 spec.md
 ```
