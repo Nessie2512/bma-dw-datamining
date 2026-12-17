@@ -77,7 +77,10 @@ DIVIDE([Marcadores PAID], [Registos Mensais])
 Alunos = DISTINCTCOUNT(Fato_Pagamento_Mensal[aluno_sk])
 
 Média de Meses Pagos =
-AVERAGE(Dim_Aluno_Minerado[total_meses_pagos])
+AVERAGEX(
+    VALUES(Fato_Pagamento_Mensal[aluno_sk]),
+    CALCULATE(SUM(Fato_Pagamento_Mensal[flag_paid]))
+)
 ```
 
 Não chamar “inadimplentes” aos alunos com lacunas; apresentar a métrica como
